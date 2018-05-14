@@ -13,7 +13,7 @@
 ***
 
 
-**Part 2 - Build portfolio using Wordpress**
+**Part 2 - Build sites from scratch using HTML/CSS**
 
 * 7 Thursday	05/24
 * 8 Friday	05/25
