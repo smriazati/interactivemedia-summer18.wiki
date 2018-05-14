@@ -1,11 +1,11 @@
 **Part 1 - Designing websites in Adobe Illustrator**
 
-* 1 Wednesday	05/16
-* 2 Thursday	05/17
-* 3 Friday	05/18
-* 4 Monday	05/21
-* 5 Tuesday	05/22
-* 6 Wednesday	05/23
+* [1 Wednesday  5/16](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-1)
+* [2 Thursday  5/17](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-2)
+* [3 Friday  5/18](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-3)
+* [4 Monday  5/21](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-4)
+* [5 Monday  5/22](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-5)
+* [6 Monday  5/23](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-6)
 
 **Project 1 due 5/24 at 8:00 a.m.**
 
