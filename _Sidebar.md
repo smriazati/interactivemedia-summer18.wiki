@@ -23,8 +23,8 @@
 * [9 Tuesday	05/29](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-9,-10,-11)
 * [10 Wednesday	05/30](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-9,-10,-11)
 * [11 Thursday	05/31](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-9,-10,-11)
-* [12 Friday	06/01](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-12)
-* [13 Monday	06/04](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-13)
+* [12 Friday	06/01](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-12-&-13)
+* [13 Monday	06/04](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-12-&-13)
 
 **Project 2 due 6/4 at 8:00 a.m.**
 
