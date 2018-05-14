@@ -4,7 +4,7 @@ Get oriented to the online learning environment, introduce yourself, purchase we
 ## **Lesson:**
 
 Course overview - Instructor introduction & syllabus review
-* Watch: [welcome and instructor introduction](https://youtu.be/HW14iQixI4w)
+* Watch: [Welcome and instructor introduction](https://youtu.be/HW14iQixI4w)
 * Review the syllabus (check Sakai or your email for link to syllabus):
     - Watch: [Syllabus overview pt. 1](https://www.youtube.com/watch?v=EYTI_MaPXWA&feature=youtu.be)
     - Watch: [Syllabus overview pt. 2](https://www.youtube.com/watch?v=ATuqqNd7CdQ&feature=youtu.be)
