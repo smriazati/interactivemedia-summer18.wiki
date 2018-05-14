@@ -3,10 +3,10 @@ Get oriented to the online learning environment, introduce yourself, purchase we
 
 ## **Lesson:**
 
-* Watch video: Welcome and instructor introduction_
+* Watch video: Welcome and instructor introduction
 * Review the syllabus and course
     - Watch: Overview
-    - Watch: Getting organized and staying that way
+    - Watch: Piazza
 
 ### What is interactivity? What is the internet? What is this class?
 
