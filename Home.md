@@ -52,5 +52,5 @@ Below is a guideline for how grades are described within this course:
 * C, followed instructions, seems to understand basics but did the minimum to pass
 * C-, has glimpses of potential in a limited range
 * D+, did not demonstrate understanding of the basics but tried
-* D, D-, or F, did not demonstrate effort or understanding of basics, incomplete
+* D or F, did not demonstrate effort or understanding of basics, incomplete
 
