@@ -1,9 +1,12 @@
 # MEJO187: Foundations of Interactive Media
-Summer Session 1, 2018
+
+Summer Session 1, 2018, Online
+
 
 Instructor: Sarah Riazati
+Contact: sarahriazati@gmail.com
+Office hours: Remotely, by appointment
 
-Welcome to the course wiki for MEJO187. 
 
 Refer daily to this site for the course schedule. 
 
@@ -26,6 +29,7 @@ Learn how to code websites by hand using the front-end development languages of 
 
 Build on the previous unit to learn the Bootstrap grid system, and the principles of RWD.
 
-**Part 4: Building portfolios using Wordpress **
+
+**Part 4: Building portfolios using Wordpress**
 
 Use a content management system (Wordpress) to create a portfolio for your work in this class. Customize an existing WP theme using CSS, PHP and plugins. 
