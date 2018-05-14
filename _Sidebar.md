@@ -1,3 +1,5 @@
+[Home](https://github.com/smriazati/interactivemedia-summer18/wiki/)
+
 **Part 1 - Designing websites in Adobe Illustrator**
 
 * [1 Wednesday  5/16](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-1)
