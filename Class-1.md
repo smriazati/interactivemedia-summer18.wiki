@@ -30,5 +30,5 @@ Get oriented to the online learning environment, introduce yourself, purchase we
 
 ## **Piazza prompt**
 
-1. Introduce yourself. Tell us your name, major, year, hometown, where you are while taking this class, and why you enrolled in the class.
+1. Introduce yourself. Tell us your name, major, year, hometown, where you are while taking this class, if you have previous experience in coding or design, and why you enrolled in the class.
 2. Share your thoughts on the job description and interactive storytelling example
