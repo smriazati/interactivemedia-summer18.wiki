@@ -1,6 +1,11 @@
 ## **Goal**
 Introduce HTML and CSS through Code Academy tutorials. You should take copious notes on the tutorials, and you will submit them for a homework grade
 
+## What's due? 
+
+* CA Notes #1: 5/28 by 11:55 p.m. 
+
+
 ## **Lesson:**
 
 Over the next few days, you will work through Code Academy Tutorials to get up to speed on HTML and CSS. The time required to complete the tutorials is significant, so you should pace yourself and spend time working through the series each day.
@@ -40,7 +45,7 @@ Complete the [Code Academy HTML &amp; CSS](https://www.codecademy.com/en/tracks/
 
 > **Tip: Take notes on these tutorials!** You must take thorough notes as you work through the tutorials. How you collect and structure your notebook is up to you, but it must be organized and legible. You should make a list of new HTML tags and CSS rules, make screenshots or draw diagrams, copy working code snippets and describe their function, and write down other important info that you encounter. This notebook will be an important reference for your project. You will submit your notes on Sakai for homework.
 
-### **Due: Submit your notes on these tutorials on Sakai by 11:55 pm on 5/28.**
+### **Due: Submit your notes on these tutorials on Sakai by 11:55 p.m. on 5/28.**
 
 ## Piazza Participation
 
