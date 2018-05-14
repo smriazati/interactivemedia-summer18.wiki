@@ -1,8 +1,8 @@
-## **Goal:**
+## **Goal**
 
 Work on Project 2
 
-## **Lesson:**
+## **Lesson**
 
 No specific readings or tutorials. You should work on Project 2 and research additional questions as needed.
 
