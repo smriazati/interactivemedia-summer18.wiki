@@ -8,4 +8,5 @@ No specific readings or tutorials. You should work on Project 2 and research add
 
 ## Piazza Participation
 
-- Discuss the readings, share a solution that you figured out from the tutorials, post a relevant resource for your peers, etc…
+Don't forget to post a daily Piazza comment for each day of the course. You can discuss the tutorials, post a relevant resource for your peers, share thoughts or questions on Project 2, etc…
+
