@@ -1,4 +1,4 @@
-**Part 1 - Designing websites in Adobe Illustrator **
+**Part 1 - Designing websites in Adobe Illustrator**
 
 * 1 Wednesday	05/16
 * 2 Thursday	05/17
@@ -8,6 +8,10 @@
 * 6 Wednesday	05/23
 
 **Project 1 due 5/24 at 8:00 a.m.**
+
+
+***
+
 
 **Part 2 - Build portfolio using Wordpress**
 
@@ -22,11 +26,17 @@
 **Project 2 due 6/4 at 8:00 a.m.**
 
 
+***
+
+
 **Part 3 - Build responsive site using Bootstrap**
 
 _Coming soon_
 * Classes 14-18
 * **Project 3 due 6/11 at 8:00 a.m.**
+
+
+***
 
 
 **Part 4 - Build portfolio using Wordpress**
