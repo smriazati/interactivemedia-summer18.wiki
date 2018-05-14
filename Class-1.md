@@ -6,6 +6,7 @@ Get oriented to the online learning environment, introduce yourself, purchase we
 _Watch video: Welcome and instructor introduction_
 
 Review the syllabus and course
+
 _* Watch video: Overview_
 _* Watch video: Getting organized and staying that way_
 
@@ -25,7 +26,7 @@ _* Watch video: Getting organized and staying that way_
 
 * Follow instructions in the syllabus to download the Adobe Creative Cloud software packages we will use in this class: Adobe Illustrator, Photoshop and Acrobat
 * Follow instructions to purchase your web hosting &amp; domain from Godaddy.com:
-* [Watch this video](https://www.youtube.com/watch?v=c4RZUkRVbVA) first. This video reviews exactly how to set up your shopping cart so you purchase the correct products for the correct price
+    - [Watch this video](https://www.youtube.com/watch?v=c4RZUkRVbVA) first. This video reviews exactly how to set up your shopping cart so you purchase the correct products for the correct price
     - After watching the video, refer to [these text instructions](https://drive.google.com/open?id=1Gs7NZqcC1upJsw3B8ed73bPjdCgKdcA5KdZgqzTpxmo) to make your purchase
     - Confirm you have purchased a domain by adding it to the &quot;Class Site URLs&quot; spreadsheet - you can find a link to this spreadsheet in the Resources folder of Sakai
 
