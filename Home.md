@@ -3,8 +3,7 @@
 Summer Session 1, 2018, Online
 
 
-* Instructor: Sarah Riazati
-* Contact: sarahriazati@gmail.com
+* Instructor: Sarah Riazati / sarahriazati@gmail.com
 * Office hours: Remotely, by appointment
 
 
