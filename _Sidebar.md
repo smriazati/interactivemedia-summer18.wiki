@@ -17,16 +17,16 @@
 
 **Part 2 - Building sites from scratch using HTML/CSS**
 
-* [7 Thursday	05/24](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-7-&-8)
-* [8 Friday	05/25](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-7-&-8)
+* [7 Thursday	5/24](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-7-&-8)
+* [8 Friday	5/25](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-7-&-8)
 * _Monday 5/28 is Memorial Day_
-* [9 Tuesday	05/29](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-9,-10,-11)
-* [10 Wednesday	05/30](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-9,-10,-11)
-* [11 Thursday	05/31](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-9,-10,-11)
-* [12 Friday	06/01](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-12-&-13)
-* [13 Monday	06/04](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-12-&-13)
+* [9 Tuesday	5/29](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-9,-10,-11)
+* [10 Wednesday	5/30](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-9,-10,-11)
+* [11 Thursday	5/31](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-9,-10,-11)
+* [12 Friday	6/1](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-12-&-13)
+* [13 Monday	6/4](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-12-&-13)
 
-**Project 2 due 6/4 at 8:00 a.m.**
+**Project 2 due 6/5 at 8:00 a.m.**
 
 
 ***
