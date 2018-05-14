@@ -1,10 +1,10 @@
-## Assign: 
+## Assign 
 [Project 1](https://drive.google.com/open?id=1HeqkDzYZDC4jNz4BIQnn-QfnaePTTDfDRn75eWDi4Rg): Review the project description and watch the project overview video.
 
-## Goal:
+## Goal
 Understand the process of wireframing, understand typography on the web
 
-## Lesson:
+## Lesson
 
 ### More Illustrator tutorials
 
@@ -43,7 +43,7 @@ Read these articles about web typography &amp; wireframing:
 
 - Wireframing: Use a pen and paper to hand draw a wireframe two existing websites that you visit regularly.
 - Type palette: Use Illustrator to create a type palette with _a sans serif headline_ and a _serif body font_ (other font styles are up to you). You will submit a final version of this type palette for evaluation with Project 1, and you should seek feedback in advance of the project deadline.
-- Work on Project 1 and familiarize yourself with the project description and provided materials. Start watching the project guide videos and working through the steps outlined there.
+- Work on Project 1 and familiarize yourself with the project description and provided materials. Start working on the project over the weekend, and check in with Sarah for feedback on your progress
 
 ## Piazza participation:
 
