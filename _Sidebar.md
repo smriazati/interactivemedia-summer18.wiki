@@ -20,9 +20,9 @@
 * [7 Thursday	05/24](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-7-&-8)
 * [8 Friday	05/25](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-7-&-8)
 * _Monday 5/28 is Memorial Day_
-* [9 Tuesday	05/29](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-9)
-* [10 Wednesday	05/30](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-10)
-* [11 Thursday	05/31](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-11)
+* [9 Tuesday	05/29](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-9,-10,-11)
+* [10 Wednesday	05/30](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-9,-10,-11)
+* [11 Thursday	05/31](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-9,-10,-11)
 * [12 Friday	06/01](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-12)
 * [13 Monday	06/04](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-13)
 
