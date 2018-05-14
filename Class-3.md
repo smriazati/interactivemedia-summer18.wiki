@@ -41,7 +41,7 @@ Read these articles about web typography &amp; wireframing:
 
 ## **Assignment** 
 
-- Wireframing: Use a pen and paper to hand draw wireframe two existing websites that you visit regularly.
+- Wireframing: Use a pen and paper to hand draw a wireframe two existing websites that you visit regularly.
 - Type palette: Use Illustrator to create a type palette with _a sans serif headline_ and a _serif body font_ (other font styles are up to you). You will submit a final version of this type palette for evaluation with Project 1, and you should seek feedback in advance of the project deadline.
 - Work on Project 1 and familiarize yourself with the project description and provided materials. Start watching the project guide videos and working through the steps outlined there.
 
