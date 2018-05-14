@@ -31,7 +31,7 @@
 
 **Part 3 - Build responsive site using Bootstrap**
 
-_Coming soon_
+* _Coming soon_
 * Classes 14-18
 * **Project 3 due 6/11 at 8:00 a.m.**
 
