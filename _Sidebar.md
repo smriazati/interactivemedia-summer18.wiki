@@ -17,8 +17,8 @@
 
 **Part 2 - Building sites from scratch using HTML/CSS**
 
-* [7 Thursday	05/24](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-7)
-* [8 Friday	05/25](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-8)
+* [7 Thursday	05/24](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-7-&-8)
+* [8 Friday	05/25](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-7-&-8)
 * [9 Tuesday	05/29](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-9)
 * [10 Wednesday	05/30](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-10)
 * [11 Thursday	05/31](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-11)
