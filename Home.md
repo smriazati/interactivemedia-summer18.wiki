@@ -38,3 +38,20 @@ Build on the previous unit to learn the Bootstrap grid system, and the principle
 **Part 4: Building portfolios using Wordpress**
 
 Use a content management system (Wordpress) to create a portfolio for your work in this class. Customize an existing WP theme using CSS, PHP and plugins. 
+
+
+## Grading Guide
+
+Below is a guideline for how grades are described within this course:
+
+* A, nearly perfect in execution, quality of work is exceptional 
+* A-, work is impressive in quality, very few problems in any area
+* B+, very good performance, did more than required, might struggle in one area only
+* B, solid effort, met all requirements, fair application of skill
+* B-, needs a bit more polish, pretty good handle on things overall
+* C+, good in one area of work, but consistent problems with another area
+* C, followed instructions, seems to understand basics but did the minimum to pass
+* C-, has glimpses of potential in a limited range
+* D+, did not demonstrate understanding of the basics but tried
+* D, D-, or F, did not demonstrate effort or understanding of basics, incomplete
+
