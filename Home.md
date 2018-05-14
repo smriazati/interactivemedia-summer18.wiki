@@ -8,14 +8,14 @@ Summer Session 1, 2018, Online
 * Office hours: Remotely, by appointment
 
 
-Refer daily to this site for the course schedule. 
+## How to use this site
 
-See the syllabus on Sakai for details on the course. 
+You should refer daily to this site for the course schedule. 
 
-## Resources
+## Course Resources
 
 * [Troubleshooting guide](https://docs.google.com/document/d/1XPjk9P7PBqzdt0cy_Dsf_IlyZM9jxOtXDfPKZ3Fwi5g/edit?usp=sharing)
-* [Sakai resources](https://sakai.unc.edu/portal/directtool/daed58d6-c2ee-4211-94c2-283abf2a897c/) (requires Onyen)
+* [Sakai resources](https://sakai.unc.edu/portal/directtool/daed58d6-c2ee-4211-94c2-283abf2a897c/) for project descriptions, syllabus, other materials (requires Onyen)
 * [Piazza](https://piazza.com/unc/summer2018/mejo187/home) - Daily Piazza posts count toward your course participation grade
 
 ## Course overview
