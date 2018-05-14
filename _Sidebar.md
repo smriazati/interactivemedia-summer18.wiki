@@ -15,7 +15,7 @@
 ***
 
 
-**Part 2 - Build sites from scratch using HTML/CSS**
+**Part 2 - Building sites from scratch using HTML/CSS**
 
 * 7 Thursday	05/24
 * 8 Friday	05/25
@@ -31,7 +31,7 @@
 ***
 
 
-**Part 3 - Build responsive site using Bootstrap**
+**Part 3 - Building responsive sites using Bootstrap**
 
 * _Coming soon_
 * Classes 14-18
@@ -41,7 +41,7 @@
 ***
 
 
-**Part 4 - Build portfolio using Wordpress**
+**Part 4 - Building portfolios using Wordpress**
 
 * _Coming soon_
 * Classes 19-23
