@@ -29,7 +29,7 @@ From [HTML5: Structure, Syntax, and Semantics](https://www.lynda.com/HTML-tutori
 
 Start by signing up for an account with [Code Academy](https://www.codecademy.com/register?redirect=https%3A%2F%2Fwww.codecademy.com%2Fcourses%2Fweb-beginner-en-HZA3b%2F0%2F1%3Fcurriculum_id%3D50579fb998b470000202dc8b). _Make sure to do all of your tutorial work logged in to this account, so you can save your progress._ Don&#39;t skip these tutorials if you have previous experience with HTML, do all of the Code Academy tutorials anyway. You&#39;ll be able to do them quickly, and they will be a good \*refresher\*
 
-Complete the [Code Academy HTML &amp; CSS](https://www.codecademy.com/en/tracks/web) tutorial. The course is meant to take 7 hours, and you should complete this by the end of class 8.
+Complete the [Code Academy HTML &amp; CSS](https://www.codecademy.com/en/tracks/web) tutorial. The course is meant to take 7 hours, and you should complete this before class 9.
 
 - [Introduction to HTML](https://www.codecademy.com/en/tracks/web)
 - [HTML Structure: Using Lists](https://www.codecademy.com/en/tracks/web)
@@ -40,7 +40,7 @@ Complete the [Code Academy HTML &amp; CSS](https://www.codecademy.com/en/tracks/
 
 > **Tip: Take notes on these tutorials!** You must take thorough notes as you work through the tutorials. How you collect and structure your notebook is up to you, but it must be organized and legible. You should make a list of new HTML tags and CSS rules, make screenshots or draw diagrams, copy working code snippets and describe their function, and write down other important info that you encounter. This notebook will be an important reference for your project. You will submit your notes on Sakai for homework.
 
-**Due: Submit your notes on these tutorials on Sakai by 11:55 pm on 5/28.**
+### **Due: Submit your notes on these tutorials on Sakai by 11:55 pm on 5/28.**
 
 ## Piazza Participation
 
