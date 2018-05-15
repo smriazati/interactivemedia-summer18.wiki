@@ -45,7 +45,7 @@ Complete the [Code Academy HTML &amp; CSS](https://www.codecademy.com/en/tracks/
 
 ### Note-taking assignment
 
-Take notes on these tutorials!** You must take thorough notes as you work through the tutorials. How you collect and structure your notebook is up to you, but it must be organized and legible. You should make a list of new HTML tags and CSS rules, make screenshots or draw diagrams, copy working code snippets and describe their function, and write down other important info that you encounter. This notebook will be an important reference for your project. You will submit your notes on Sakai for homework.
+**Take notes on these tutorials!** You should take thorough notes as you work through the tutorials. How you collect and structure your notebook is up to you (digital, handwritten, etc), but it must be organized and legible. You should make a list of new HTML tags and CSS rules, make screenshots or draw diagrams for later reference, copy working code snippets and describe their function, and write down other important info that you encounter. This notebook will be an important reference for your project. You will submit your notes on Sakai for homework.
 
 **Due: Submit your notes on these tutorials on Sakai by 11:55 p.m. on 5/28.**
 
