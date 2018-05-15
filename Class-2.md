@@ -39,7 +39,7 @@ Watch these videos about psychology and design:
 
 ## Assignment:
 
-* Read: [Common web layouts](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Common_web_layouts). Practice using Adobe Illustrator by using the drawing, color and text tools to recreate [4 of the layouts](https://drive.google.com/open?id=1fiZ0zUzks5MiP-KExlKtejgFIza6M8XQ) described in the &quot;Common Web Layouts&quot; article. You should pick 1 layout from each row.
+* Read: [Common web layouts](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Common_web_layouts). Practice using Adobe Illustrator by using the drawing, color and text tools to recreate [4 of the layouts](https://drive.google.com/open?id=1fiZ0zUzks5MiP-KExlKtejgFIza6M8XQ) described in the article. You should pick 1 layout from each row. Submit your file on Sakai. 
 
 ## Piazza participation:
 
