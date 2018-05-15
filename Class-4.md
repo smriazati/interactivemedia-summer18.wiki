@@ -38,6 +38,7 @@ Watch the following Lynda.com videos from the [**Illustrator for Web Design: Aes
     - buttons (up, over, active)
     - progress bar
     - tabbed interface
+- Submit evidence of your assignments on Sakai
 - Continue working on Project 1.
 
 ## Piazza participation
