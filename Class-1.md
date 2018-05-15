@@ -32,4 +32,4 @@ Course overview:
 ## **Piazza prompt**
 
 1. Introduce yourself. Tell us your name, major, year, hometown, where you are while taking this class, if you have previous experience in coding or design, and why you enrolled in the class. **Make sure to post this introduction inside the "introductions" folder. I already posted my own intro in the folder - you can reply to that or start your own thread.**
-2. Share your thoughts on the job description and interactive storytelling example. **Make sure to post this inside the "part1" folder.**
+2. Share your thoughts on one of the interactive storytelling examples. You might choose to apply the principles laid out in the "Principles of Design" video in reference to one of the interactive examples. **Make sure to post this inside the "part1" folder.**
