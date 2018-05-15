@@ -1,5 +1,5 @@
 ## Assign 
-[Project 1](https://drive.google.com/open?id=1HeqkDzYZDC4jNz4BIQnn-QfnaePTTDfDRn75eWDi4Rg): Review the project description and watch the project overview video.
+**Project 1**: See Sakai > Resources for the project description. Review the project description and watch the project overview video.
 
 ## Goal
 Understand the process of wireframing, understand typography on the web
