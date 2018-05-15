@@ -14,6 +14,8 @@ Course overview:
 * Watch video: [How the web works](https://www.youtube.com/watch?v=c4RZUkRVbVA)
 * Review this sample job description from Vox media: [Storytelling Front End Engineer](https://drive.google.com/open?id=1eCoUgO-Z9UNkGXElC-KYVgvqG2judMMN)
 
+* Watch video: [Principles of Design](https://www.youtube.com/watch?v=ZK86XQ1iFVs)
+
 * Spend some time reading/watching/reviewing these three examples of interactive storytelling, and respond to them on Piazza (see the prompt below):
 
 1. [Lost Mothers](https://www.propublica.org/series/lost-mothers): A ProPublica Report interactive a. icle. **Additionally** , read [Adriana Gallardo&#39;s Twitter thread](https://twitter.com/otraletra/status/942845814354845696) explaining the project&#39;s methods and goals in addition to clicking through the project.
