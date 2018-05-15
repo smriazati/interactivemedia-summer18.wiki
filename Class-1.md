@@ -29,8 +29,7 @@ Course overview:
 * Follow instructions to purchase your web hosting &amp; domain from Godaddy.com:
     - [Watch this video](https://www.youtube.com/watch?v=c4RZUkRVbVA) first. This video reviews exactly how to set up your shopping cart so you purchase the correct products for the correct price
     - After watching the video, refer to [these text instructions](https://drive.google.com/open?id=1Gs7NZqcC1upJsw3B8ed73bPjdCgKdcA5KdZgqzTpxmo) to make your purchase
-    - Confirm you have purchased a domain by adding it to the &quot;Class Site URLs&quot; spreadsheet - you can find a link to this spreadsheet in the Resources folder of Sakai
-
+* Confirm you have purchased a domain by submitting your URL on Sakai in "Class 1 Assignment"
 ## **Piazza prompt**
 
 1. Introduce yourself. Tell us your name, major, year, hometown, where you are while taking this class, if you have previous experience in coding or design, and why you enrolled in the class. **Make sure to post this introduction inside the "introductions" folder. I already posted my own intro in the folder - you can reply to that or start your own thread.**
