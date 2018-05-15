@@ -43,9 +43,11 @@ Complete the [Code Academy HTML &amp; CSS](https://www.codecademy.com/en/tracks/
 - [CSS Classes and IDs](https://www.codecademy.com/en/tracks/web)
 - [CSS Element Positioning](https://www.codecademy.com/en/tracks/web)
 
-> **Tip: Take notes on these tutorials!** You must take thorough notes as you work through the tutorials. How you collect and structure your notebook is up to you, but it must be organized and legible. You should make a list of new HTML tags and CSS rules, make screenshots or draw diagrams, copy working code snippets and describe their function, and write down other important info that you encounter. This notebook will be an important reference for your project. You will submit your notes on Sakai for homework.
+### Note-taking assignment
 
-### **Due: Submit your notes on these tutorials on Sakai by 11:55 p.m. on 5/28.**
+Take notes on these tutorials!** You must take thorough notes as you work through the tutorials. How you collect and structure your notebook is up to you, but it must be organized and legible. You should make a list of new HTML tags and CSS rules, make screenshots or draw diagrams, copy working code snippets and describe their function, and write down other important info that you encounter. This notebook will be an important reference for your project. You will submit your notes on Sakai for homework.
+
+**Due: Submit your notes on these tutorials on Sakai by 11:55 p.m. on 5/28.**
 
 ## Piazza Participation
 
