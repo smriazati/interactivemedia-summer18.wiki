@@ -28,19 +28,18 @@ Watch the following Lynda.com videos from the [**Illustrator for Web Design**](h
 
 
 
-### The big picture - what is UX design about? 
-Read these articles / watch these videos about User Experience (UX) and web design:
+### The big picture 
+Watch these videos about psychology and design:
+* [Interaction design and Gestalt Principles](https://www.youtube.com/watch?v=LlzuJqZ797U)
 * Don Norman, the inventor &amp; populizer of the term UX:
     - Read: [The Definition of User Experience (UX)](https://www.nngroup.com/articles/definition-user-experience/)
     - Watch: [The Role of Machines and Humans in Good UX Design](https://www.youtube.com/watch?v=15VmXVPVkyg)
     - Watch: [Design for how people think](https://www.youtube.com/watch?time_continue=16&amp;v=vdDwe0bM4U4)
     - Watch: [Thumbs up for solving non-linear reading needs](https://www.youtube.com/watch?v=v3RMFWRzdvo)
-* [Creating Next Generation User Experiences | Phill Motuzas](https://www.youtube.com/watch?v=UDCjdfsqfqs)
-* Read: [Common web layouts](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Common_web_layouts)
 
 ## Assignment:
 
-* Practice using Adobe Illustrator by using the drawing, color and text tools to recreate [4 of the layouts](https://drive.google.com/open?id=1fiZ0zUzks5MiP-KExlKtejgFIza6M8XQ) described in the &quot;Common Web Layouts&quot; article. You should pick 1 layout from each row.
+* Read: [Common web layouts](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Common_web_layouts). Practice using Adobe Illustrator by using the drawing, color and text tools to recreate [4 of the layouts](https://drive.google.com/open?id=1fiZ0zUzks5MiP-KExlKtejgFIza6M8XQ) described in the &quot;Common Web Layouts&quot; article. You should pick 1 layout from each row.
 
 ## Piazza participation:
 
