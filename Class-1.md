@@ -19,7 +19,7 @@ Course overview:
 * Spend some time reading/watching/reviewing these three examples of interactive storytelling, and respond to them on Piazza (see the prompt below):
     1. [Lost Mothers](https://www.propublica.org/series/lost-mothers): A ProPublica Report interactive article. Additionally, read [Adriana Gallardo&#39;s Twitter thread](https://twitter.com/otraletra/status/942845814354845696) explaining the project&#39;s methods and goals in addition to clicking through the project.
     2. [The Land I Trust](https://content.sierraclub.org/coal/stories): A Sierra Club audio storytelling project site
-    3. [One Block in Bed-Stuy](http://nymag.com/oneblock/): a NY Magazine interactive article
+    3. [One Block in Bed-Stuy](http://nymag.com/oneblock/): An NY Magazine interactive article
 
 
 ## **Homework**
