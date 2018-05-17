@@ -44,4 +44,4 @@ Watch these videos about psychology and design:
 ## Piazza participation:
 
 * Post screenshots of the layouts you recreated using Illustrator, and share your experience working in Illustrator.
-* Discuss the readings. What is the difference between UX &amp; UI design? Do you recognize any of the common web layouts in sites that you visit regularly? Do you agree with Motuzas&#39; ideas about the next generation of natural user interfaces?
+* Discuss the readings. What is the difference between UX &amp; UI design? Do you recognize any of the common web layouts in sites that you visit regularly? How are Gestalt principles used in the design of everyday things? 
