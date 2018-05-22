@@ -5,6 +5,9 @@ Introduce HTML and CSS through Code Academy tutorials. You should take copious n
 
 * CA Notes #1: 5/28 by 11:55 p.m. 
 
+## Project 2
+
+Before diving in to the lesson, take a moment to read the Project 2 description on Sakai. Keep an eye out on Piazza for the video guide for the project. 
 
 ## **Lesson:**
 
