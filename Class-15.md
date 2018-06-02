@@ -2,7 +2,7 @@
 ## **Goal**
 Learn more about using Bootstrap classes for layout
 
-> Note: You should use **Bootstrap 4** for your projects. Beware of careless Googling, which might lead you to Bootstrap 2 or 3. [The documentation site for Bootstrap 4 is here.](https://getbootstrap.com/docs/4.0/getting-started/introduction/).
+> Note: You should use **Bootstrap 4** for your projects. Beware of careless Googling, which might lead you to Bootstrap 2 or 3. [The documentation site for Bootstrap 4 is here.](https://getbootstrap.com/docs/4.0/getting-started/introduction/)
 
 ## Project 3
 
@@ -25,4 +25,4 @@ Finish the Bootstrap Grid Assignment (see Class 14 Homework for details) and sub
 
 ## Piazza
 
-Discuss what you learned in Code Academy and Lynda today, or more reactions to Bootstrap
+Discuss what you learned in Code Academy and Lynda today, or share more reactions to Bootstrap
