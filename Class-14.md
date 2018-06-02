@@ -20,7 +20,7 @@ First, watch these videos for an overview of Bootstrap, and for a demonstration 
 * [Getting Started with Bootstrap Part 2](https://youtu.be/SanVF3FCVG8)
 * [Getting Started with Bootstrap Part 3](https://youtu.be/KzDcaGi28Xg)
 
-Now, familiarize yourself with the Bootstrap documentation website. You will refer to this site frequently for instruction and code snippets. 
+Now, [familiarize yourself with the Bootstrap documentation website](http://getbootstrap.com/docs/4.0/getting-started/). You will refer to this site frequently for instruction and code snippets. 
 
 * Read the ["Introduction" section on the Getting Started page](https://getbootstrap.com/docs/4.0/getting-started/introduction/), and make note of the starter template. 
 * In the Layout section, read: 
