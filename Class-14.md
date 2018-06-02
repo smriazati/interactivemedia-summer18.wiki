@@ -1,6 +1,5 @@
 ## **Goal**
-Introduce Bootstrap and concepts of responsive web design
-
+Introduce responsive web design and get started with Bootstrap for layou
 
 ## **Lesson:**
 
@@ -15,16 +14,28 @@ Before we dive into Bootstrap, let's first learn about **Responsive Web Design**
 
 ### Learning Bootstrap
 
+First, watch this video for an overview of Bootstrap and a definition of framework.
 
+Now, familiarize yourself with the Bootstrap documentation website. You will refer to this site frequently for instruction and code snippets. 
+
+* Read the ["Introduction" section on the Getting Started page](https://getbootstrap.com/docs/4.0/getting-started/introduction/), and make note of the starter template. 
+* In the Layout section, read: 
+	* [Overview](https://getbootstrap.com/docs/4.0/layout/overview/)
+	* [Grid](https://getbootstrap.com/docs/4.0/layout/grid/)
 
 
 ## Homework
 
-You just got over a big hurdle finishing Project 2! So, you'll have until tomorrow at midnight to work on your Bootstrap Grid Assignment...
+You just got over a big hurdle finishing Project 2! So, you'll have until tomorrow at midnight to work on your Bootstrap Grid Assignment, where you should build a website with the following grid:
 
-Follow the instructions in the video above to build a web site with a grid like this: 
+* A full-width header with centered text (_hint_: .jumbotron, .text-center) 
+* A section with three columns of equal widths that breaks into a single column on small screen sizes - put images into these columns (_hint_: .col-sm-4)
+* A .container with two columns, one of 2/3 width and the other of 1/3 width that breaks into a single column on small screen sizes. Put several paragraphs of text into the bigger column, and an image into the smaller column (_hint:_ .col-sm-8, .col-sm-4)
+* A full-width footer with centered text, with copyright info (_hint:_ &copy; 2018)
 
-Post your site online and submit your URL on Sakai by 11:55pm, 6/6. 
+The Bootstrap overview video in the "Learning Bootstrap" section above walks you through creating a website similar to these instructions. Refer back to the video as you write your own code! 
+
+**Post your grid assignment site online and submit your URL on Sakai **by 11:55pm, 6/6.** 
 
 
 ## Piazza Participation
