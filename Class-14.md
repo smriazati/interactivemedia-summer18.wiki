@@ -1,5 +1,5 @@
 ## **Goal**
-Introduce responsive web design and get started with Bootstrap for layou
+Introduce responsive web design and get started with Bootstrap for layout
 
 ## **Lesson:**
 
