@@ -34,9 +34,12 @@
 
 **Part 3 - Building responsive sites using Bootstrap**
 
-* _Coming soon_
-* Classes 14-18
-* **Project 3 due 6/11 at 8:00 a.m.**
+* 14 Tuesday 6/5
+* 15 Wednesday 6/6
+* 16 Thursday 6/7
+* 17 Friday 6/8
+* 18 Monday 6/11 
+* **Project 3 due 6/11 at 11:55 p.m.**
 
 
 ***
@@ -46,4 +49,4 @@
 
 * _Coming soon_
 * Classes 19-23
-* **Project 4 due 6/18 at 11:59 p.m.**
+* **Project 4 due 6/18 at 11:55 p.m.**
