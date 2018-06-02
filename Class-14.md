@@ -14,7 +14,11 @@ Before we dive into Bootstrap, let's first learn about **Responsive Web Design**
 
 ### Learning Bootstrap
 
-First, watch this video for an overview of Bootstrap and a definition of framework.
+First, watch these videos for an overview of Bootstrap, and for a demonstration of how to complete the Bootstrap Grid homework assignment: 
+
+* [Getting Started with Bootstrap Part 1]()
+* [Getting Started with Bootstrap Part 2]()
+* [Getting Started with Bootstrap Part 3]()
 
 Now, familiarize yourself with the Bootstrap documentation website. You will refer to this site frequently for instruction and code snippets. 
 
@@ -26,12 +30,14 @@ Now, familiarize yourself with the Bootstrap documentation website. You will ref
 
 ## Homework
 
-You just got over a big hurdle finishing Project 2! So, you'll have until tomorrow at midnight to work on your Bootstrap Grid Assignment, where you should build a website with the following grid:
+You just got over a big hurdle finishing Project 2! So, I'll give you until tomorrow at midnight to work on your Bootstrap Grid assignment, where you should build for yourself the single-page Roy William's bio website with the following grid:
 
 * A full-width header with centered text (_hint_: .jumbotron, .text-center) 
 * A section with three columns of equal widths that breaks into a single column on small screen sizes - put images into these columns (_hint_: .col-sm-4)
 * A .container with two columns, one of 2/3 width and the other of 1/3 width that breaks into a single column on small screen sizes. Put several paragraphs of text into the bigger column, and an image into the smaller column (_hint:_ .col-sm-8, .col-sm-4)
 * A full-width footer with centered text, with copyright info (_hint:_ &copy; 2018)
+
+[Download the images and bio text here:](https://drive.google.com/open?id=115qeLsVdEESMSZIRzRDMP3gUwGmfGGNv) 
 
 The Bootstrap overview video in the "Learning Bootstrap" section above walks you through creating a website similar to these instructions. Refer back to the video as you write your own code! 
 
