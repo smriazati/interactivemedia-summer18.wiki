@@ -1,7 +1,7 @@
 ## **Goal**
 Introduce responsive web design and get started with Bootstrap for layout
 
-## **Lesson:**
+## **Lesson**
 
 In this unit, you will learn about Bootstrap, a responsive web design framework that uses pre-built CSS classes to quickly create responsive websites. The unit project will ask you to re-envision the content of your previous project as a responsive website, including several bootstrap components. 
 
