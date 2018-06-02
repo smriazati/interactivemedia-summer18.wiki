@@ -5,15 +5,28 @@ Learn about Bootstrap Components
 
 Bootstrap comes with a library of pre-built components like responsive hamburger menus and image carousels (both of these components are *required* to be in Project 2!)
 
-Follow these tutorials to learn how to set up a responsive navigation menu:
+### Responsive navigation 
 
-* Read the Wikipedia article for [Hamburger button](https://en.wikipedia.org/wiki/Hamburger_button)
-* Watch [this demonstration of setting it up on your site](#)
+Responsive navigation collapses into a "hamburger menu" on mobile devices. Read more about this [UI pattern here.](https://en.wikipedia.org/wiki/Hamburger_button)
 
-Follow these tutorials to learn how to set up a responsive image carousel:
-* Watch [this demonstration of setting it up on your site](#)
+Learn how to set up responsive navigation by following these tutorials:
+* Watch [this demonstration of setting up a collapsible navigation on your site](#)
+* On Lynda.com, watch the following section of the [Bootstrap 4 Essential Training](https://www.lynda.com/Bootstrap-tutorials/Bootstrap-4-Essential-Training/372545-2.html?org=unc.edu)
+    * Using Navs and Navbar Components
+* Read [What's the difference between Navs and Navbars](https://stackoverflow.com/questions/14022135/in-twitter-bootstrap-what-is-the-difference-between-the-navbar-and-nav-pills)
 
-Project 2 asks you to research and integrate _one_ additional component into your site. Check out the [full list of available components here](https://getbootstrap.com/docs/4.0/components/alerts/). Which will you use on your site? 
+### Image Carousels
+
+Learn how to set up a responsive image carousel by following these tutorials:
+
+* Watch [this demonstration of setting up a collapsible navigation on your site](#)
+* On Lynda.com, watch the following video of the [Bootstrap 4 Essential Training](https://www.lynda.com/Bootstrap-tutorials/Bootstrap-4-Essential-Training/372545-2.html?org=unc.edu):
+   * [Build Carousels - 13 min.](https://www.lynda.com/Bootstrap-tutorials/Build-carousels/372545/702989-4.html?org=unc.edu)
+
+
+### An extra component... 
+
+Project 2 asks you to research and integrate _one_ additional component into your site. Check out the [full list of available components here](https://getbootstrap.com/docs/4.0/components/alerts/). Which will you use on your site? Look up relevant tutorials on Lynda.com or YouTube, and share good resources on Piazza for your classmates. 
 
 ## Homework
 
