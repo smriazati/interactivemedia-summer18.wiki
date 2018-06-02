@@ -39,7 +39,8 @@
 * [16 Thursday 6/7](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-16)
 * [17 Friday 6/8](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-17-&-18)
 * [18 Monday 6/11](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-17-&-18)
-* **Project 3 due 6/11 at 11:55 p.m.**
+
+**Project 3 due 6/11 at 11:55 p.m.**
 
 
 ***
