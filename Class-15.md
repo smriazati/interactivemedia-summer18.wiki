@@ -1,37 +1,28 @@
+
 ## **Goal**
-Learn more about Bootstrap from Lynda.com tutorials
+Learn more about using Bootstrap classes for layout
 
 > Note: You should use **Bootstrap 4** for your projects. Beware of careless Googling, which might lead you to Bootstrap 2 or 3. [The documentation site for Bootstrap 4 is here.](https://getbootstrap.com/docs/4.0/getting-started/introduction/).
 
+## Project 3
+
+Review the project assignment for Project 3, now available on Sakai.  
+
+
 ## **Lesson:**
 
-### Bootstrap for Layout
-
-Watch these videos 
+* Work through [this Code Academy tutorial for Layout in Bootstrap](https://www.codecademy.com/courses/web-beginner-en-yjvdd/0/1). Note that this tutorial refers to a previous version of Bootstrap, but the class names remain the same in Bootstrap 4! 
 
 
-### Bootstrap Components
-
-Bootstrap comes with a library of pre-built components like responsive hamburger menus and image carousels (both of these components are *required* to be in Project 2!)
-
-Follow these tutorials to learn how to set up a responsive navigation menu:
-
-* Read the Wikipedia article for [Hamburger button](https://en.wikipedia.org/wiki/Hamburger_button)
-* Watch [this demonstration of setting it up on your site]()
-
-Follow these tutorials to learn how to set up a responsive image carousel:
-* Watch [this demonstration of setting it up on your site]()
-
-Project 2 asks you to research and integrate _one_ additional component into your site. Check out the [full list of available components here](https://getbootstrap.com/docs/4.0/components/alerts/). Which will you use on your site? 
-
-
+* Watch these Lynda.com videos from the [Bootstrap 4 Essential Training](https://www.lynda.com/Bootstrap-tutorials/Bootstrap-4-Essential-Training/372545-2.html?org=unc.edu)
+	* Part 3: Mastering Layout in Bootstrap
 
 
 ## Homework
 
-Finish working on your Bootstrap Grid assignment, and submit a URL to your project on Sakai by 11:55pm today. 
+Finish the Bootstrap Grid Assignment (see Class 14 Homework for details) and submit it on Sakai by 11:55 p.m. today. 
 
 
-## Piazza Participation
+## Piazza
 
-Discuss thoughts on using Bootstrap to build layouts! 
+Discuss what you learned in Code Academy and Lynda today, or more reactions to Bootstrap
