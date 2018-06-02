@@ -16,9 +16,9 @@ Before we dive into Bootstrap, let's first learn about **Responsive Web Design**
 
 First, watch these videos for an overview of Bootstrap, and for a demonstration of how to complete the Bootstrap Grid homework assignment: 
 
-* [Getting Started with Bootstrap Part 1]()
-* [Getting Started with Bootstrap Part 2]()
-* [Getting Started with Bootstrap Part 3]()
+* [Getting Started with Bootstrap Part 1](https://youtu.be/MOBCFyQUWQw)
+* [Getting Started with Bootstrap Part 2](https://youtu.be/SanVF3FCVG8)
+* [Getting Started with Bootstrap Part 3](https://youtu.be/KzDcaGi28Xg)
 
 Now, familiarize yourself with the Bootstrap documentation website. You will refer to this site frequently for instruction and code snippets. 
 
@@ -37,7 +37,7 @@ You just got over a big hurdle finishing Project 2! So, I'll give you until tomo
 * A .container with two columns, one of 2/3 width and the other of 1/3 width that breaks into a single column on small screen sizes. Put several paragraphs of text into the bigger column, and an image into the smaller column (_hint:_ .col-sm-8, .col-sm-4)
 * A full-width footer with centered text, with copyright info (_hint:_ &copy; 2018)
 
-[Download the images and bio text here:](https://drive.google.com/open?id=115qeLsVdEESMSZIRzRDMP3gUwGmfGGNv) 
+[Download the images and bio text here.](https://drive.google.com/open?id=115qeLsVdEESMSZIRzRDMP3gUwGmfGGNv) If you want to use your own content (for portfolio purposes :), feel free, but it's not required! 
 
 The Bootstrap overview video in the "Learning Bootstrap" section above walks you through creating a website similar to these instructions. Refer back to the video as you write your own code! 
 
