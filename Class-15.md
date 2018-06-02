@@ -9,7 +9,7 @@ Learn more about using Bootstrap classes for layout
 Review the project assignment for Project 3, now available on Sakai.  
 
 
-## **Lesson:**
+## **Lesson**
 
 * Work through [this Code Academy tutorial for Layout in Bootstrap](https://www.codecademy.com/courses/web-beginner-en-yjvdd/0/1). While this tutorial refers to a previous version of Bootstrap, the class names remain the same in Bootstrap 4! 
 
