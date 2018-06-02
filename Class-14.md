@@ -42,7 +42,7 @@ You just got over a big hurdle finishing Project 2! So, I'll give you until tomo
 
 The Bootstrap overview video in the "Learning Bootstrap" section above walks you through creating a website similar to these instructions. Refer back to the video as you write your own code! 
 
-**Post your grid assignment site online and submit your URL on Sakai **by 11:55pm, 6/6.** 
+**Post your grid assignment site online and submit your URL on Sakai by 11:55pm, 6/6.** 
 
 
 ## Piazza Participation
