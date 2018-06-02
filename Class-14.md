@@ -26,6 +26,7 @@ Now, [familiarize yourself with the Bootstrap documentation website](http://getb
 * In the Layout section, read: 
 	* [Overview](https://getbootstrap.com/docs/4.0/layout/overview/)
 	* [Grid](https://getbootstrap.com/docs/4.0/layout/grid/)
+* Skim through the [Content](https://getbootstrap.com/docs/4.0/content/reboot/) & [Component](https://getbootstrap.com/docs/4.0/components/alerts/) sections
 
 
 ## Homework
