@@ -10,7 +10,9 @@ Bootstrap comes with a library of pre-built components like responsive hamburger
 Responsive navigation collapses into a "hamburger menu" on mobile devices. Read more about this [UI pattern here.](https://en.wikipedia.org/wiki/Hamburger_button)
 
 Learn how to set up responsive navigation by following these tutorials:
-* Watch [this demonstration of setting up a collapsible navigation on your site](#)
+* Watch these demonstrations of setting up a collapsible navigation on your site
+    * [Responsive Menus Part 1](https://youtu.be/IrhuJwEVG3w)
+    * [Responsive Menus Part 2](https://youtu.be/HCasD-BsNp0)
 * Read [Bootstrap's documentation on the navbar component here](https://getbootstrap.com/docs/4.0/components/navbar/)
 * On Lynda.com, watch the following section of the [Bootstrap 4 Essential Training](https://www.lynda.com/Bootstrap-tutorials/Bootstrap-4-Essential-Training/372545-2.html?org=unc.edu)
     * Using Navs and Navbar Components
@@ -20,7 +22,7 @@ Learn how to set up responsive navigation by following these tutorials:
 
 Learn how to set up a responsive image carousel by following these tutorials:
 
-* Watch [this demonstration of setting up a collapsible navigation on your site](#)
+* Watch [this demonstration of setting up a collapsible navigation on your site](https://youtu.be/MuW2fzoZo3k)
 * Read [Bootstrap's documentation on the carousel component here](https://getbootstrap.com/docs/4.0/components/carousel/)
 * On Lynda.com, watch the following video of the [Bootstrap 4 Essential Training](https://www.lynda.com/Bootstrap-tutorials/Bootstrap-4-Essential-Training/372545-2.html?org=unc.edu):
    * [Build Carousels - 13 min.](https://www.lynda.com/Bootstrap-tutorials/Build-carousels/372545/702989-4.html?org=unc.edu)
