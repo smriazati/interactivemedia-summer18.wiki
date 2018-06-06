@@ -10,7 +10,7 @@ Bootstrap comes with a library of pre-built components like responsive hamburger
 Responsive navigation collapses into a "hamburger menu" on mobile devices. Read more about this [UI pattern here.](https://en.wikipedia.org/wiki/Hamburger_button)
 
 Learn how to set up responsive navigation by following these tutorials:
-* Watch these demonstrations of setting up a collapsible navigation on your site
+* Watch these demonstrations of setting up a collapsible navigation on your site. We pick up the Roy bio site where we left off at the end of the Bootstrap Grid Assignment. You can continue to follow along with your own files, or [download them here.](https://drive.google.com/open?id=1dVtlHm203KtSsuHw_52TCO_ekfAHcI0K)
     * [Responsive Menus Part 1](https://youtu.be/IrhuJwEVG3w)
     * [Responsive Menus Part 2](https://youtu.be/HCasD-BsNp0)
 * Read [Bootstrap's documentation on the navbar component here](https://getbootstrap.com/docs/4.0/components/navbar/)
