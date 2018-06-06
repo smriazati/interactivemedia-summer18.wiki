@@ -48,6 +48,12 @@
 
 **Part 4 - Building portfolios using Wordpress**
 
-* _Coming soon_
-* Classes 19-23
-* **Project 4 due 6/18 at 11:55 p.m.**
+_Coming soon_
+
+* 19 - Tuesday 6/12
+* 20 - Wednesday 6/13
+* 21 - Thursday 6/14
+* 22 - Friday 6/15
+* 23 - Monday 6/18
+
+**Project 4 due 6/18 at 11:55 p.m.**
