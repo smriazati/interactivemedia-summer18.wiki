@@ -11,6 +11,7 @@ Responsive navigation collapses into a "hamburger menu" on mobile devices. Read 
 
 Learn how to set up responsive navigation by following these tutorials:
 * Watch [this demonstration of setting up a collapsible navigation on your site](#)
+* Read [Bootstrap's documentation on the navbar component here](https://getbootstrap.com/docs/4.0/components/navbar/)
 * On Lynda.com, watch the following section of the [Bootstrap 4 Essential Training](https://www.lynda.com/Bootstrap-tutorials/Bootstrap-4-Essential-Training/372545-2.html?org=unc.edu)
     * Using Navs and Navbar Components
 * Read [What's the difference between Navs and Navbars](https://stackoverflow.com/questions/14022135/in-twitter-bootstrap-what-is-the-difference-between-the-navbar-and-nav-pills)
@@ -20,6 +21,7 @@ Learn how to set up responsive navigation by following these tutorials:
 Learn how to set up a responsive image carousel by following these tutorials:
 
 * Watch [this demonstration of setting up a collapsible navigation on your site](#)
+* Read [Bootstrap's documentation on the carousel component here](https://getbootstrap.com/docs/4.0/components/carousel/)
 * On Lynda.com, watch the following video of the [Bootstrap 4 Essential Training](https://www.lynda.com/Bootstrap-tutorials/Bootstrap-4-Essential-Training/372545-2.html?org=unc.edu):
    * [Build Carousels - 13 min.](https://www.lynda.com/Bootstrap-tutorials/Build-carousels/372545/702989-4.html?org=unc.edu)
 
