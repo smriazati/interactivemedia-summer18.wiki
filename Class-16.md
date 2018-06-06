@@ -25,6 +25,41 @@ Learn how to set up a responsive image carousel by following these tutorials:
 * On Lynda.com, watch the following video of the [Bootstrap 4 Essential Training](https://www.lynda.com/Bootstrap-tutorials/Bootstrap-4-Essential-Training/372545-2.html?org=unc.edu):
    * [Build Carousels - 13 min.](https://www.lynda.com/Bootstrap-tutorials/Build-carousels/372545/702989-4.html?org=unc.edu)
 
+#### On sizing image carousels
+
+Make the image carousel more narrow by placing it inside of a row, inside of column. [Use Bootstrap's offset utilities](https://getbootstrap.com/docs/4.0/layout/grid/#offset-classes) to center it.
+
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-6 offset-sm-3">
+              
+          <div id="carousel1" class="carousel slide" data-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img class="d-block w-100" src="images/roy1.jpg" alt="funny roy williams">
+              </div>
+              <div class="carousel-item">
+                <img class="d-block w-100" src="images/roy2.jpg" alt="content roy williams">
+              </div>
+              <div class="carousel-item">
+                <img class="d-block w-100" src="images/roy3.jpg" alt="intense roy williams">
+              </div>
+            </div>
+            <a class="carousel-control-prev" href="#carousel1" role="button" data-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="sr-only">Previous</span>
+            </a>
+            <a class="carousel-control-next" href="#carousel1" role="button" data-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="sr-only">Next</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
 
 ### An extra component... 
 
