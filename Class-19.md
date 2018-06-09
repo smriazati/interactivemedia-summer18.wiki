@@ -20,7 +20,7 @@ WordPress is an open-source [content management system](https://en.wikipedia.org
 
 Watch from Lynda [Wordpress Essential Training](https://www.lynda.com/WordPress-tutorials/WordPress-Essential-Training/372542-2.html?org=unc.edu)
 
-    * Part 1: Getting to know Wordpress
+* Part 1: Getting to know Wordpress
 
 
 ### Getting started with Wordpress
@@ -33,11 +33,12 @@ Follow the instructions in [this PDF below to install Wordpress using Godaddy's 
 
 Watch from Lynda [Wordpress Essential Training](https://www.lynda.com/WordPress-tutorials/WordPress-Essential-Training/372542-2.html?org=unc.edu)
 
-    * Part 2: Getting Started (skip the installation video)
+* Part 2: Getting Started (skip the installation video)
 
 By now, you should have an active installation of Wordpress that you can log in to. This is the beginning of your portfolio website for Project 4. The description for Project 4 is available on Sakai, and we'll go over it in more detail at the end of today's lesson. Before that, we need to start a few other Wordpress installations to finish getting set up:
-   * Visual Composer Starter theme - this is the specific starter theme you are required to use for Project 4
-   * Visual Composer plugin - this plugin adds a suite of drag-and-drop page building tools. It can take up to 1 hour to install. 
+
+* **Visual Composer Starter theme** - this is the specific starter theme you are required to use for Project 4
+* **Visual Composer plugin** - this plugin adds a suite of drag-and-drop page building tools. It can take up to 1 hour to install. 
 
 #### Wordpress Themes
 
@@ -48,8 +49,9 @@ First, let's look at what a Wordpress Theme is. From the [Wordpress Codex](https
 For this project, you will use the Visual Composer Starter theme. This theme is designed to work with the Visual Composer, a page builder plugin you will use to build layouts. 
 
 With that in mind, watch the following Lynda videos from Part 7 of [Wordpress Essential Training](https://www.lynda.com/WordPress-tutorials/WordPress-Essential-Training/372542-2.html?org=unc.edu)
-    * [Separation of Style and Content](https://www.lynda.com/WordPress-tutorials/Separation-style-content/372542/437314-4.html?org=unc.edu)
-    * [What are themes and how do they work? ](https://www.lynda.com/WordPress-tutorials/What-themes-how-do-work/372542/437315-4.html?org=unc.edu)
+
+* [Separation of Style and Content](https://www.lynda.com/WordPress-tutorials/Separation-style-content/372542/437314-4.html?org=unc.edu)
+* [What are themes and how do they work? ](https://www.lynda.com/WordPress-tutorials/What-themes-how-do-work/372542/437315-4.html?org=unc.edu)
 
 ##### Install the VC Starter theme
 
@@ -85,13 +87,14 @@ Here are some things a plugin might do:
 For a how-to guide for working with plugins, [the Wordpress Codex is the reference for everything you need to know](https://codex.wordpress.org/Managing_Plugins).
 
 Watch these two short videos to learn more about plug ins:
-    * [What are plugins and how do they work?](https://www.lynda.com/WordPress-tutorials/What-plugins-how-do-work/372542/437319-4.html?org=unc.edu)
-    * [Finding, vetting, and selecting plugins](https://www.lynda.com/WordPress-tutorials/Finding-vetting-selecting-plugins/372542/437320-4.html?org=unc.edu)
+
+* [What are plugins and how do they work?](https://www.lynda.com/WordPress-tutorials/What-plugins-how-do-work/372542/437319-4.html?org=unc.edu)
+* [Finding, vetting, and selecting plugins](https://www.lynda.com/WordPress-tutorials/Finding-vetting-selecting-plugins/372542/437320-4.html?org=unc.edu)
 
 ##### Install the Visual Composer plugin
 
-    * [Download the *free version* of the Visual Composer plugin here](https://visualcomposer.io/download/)
-    * Follow the instructions in [**this demo video to install the Visual Composer plugin**](https://youtu.be/1ce44hFecPc)
+* [Download the *free version* of the Visual Composer plugin here](https://visualcomposer.io/download/)
+* Follow the instructions in [**this demo video to install the Visual Composer plugin**](https://youtu.be/1ce44hFecPc)
    
 
 While the plugin is installing/uploading:
@@ -109,15 +112,10 @@ When your FTP upload is complete, Visual Composer is "installed", but we still n
  
 [Watch this video to activate VC & build your first page](#)
 
-
-
 ## Homework
 
 Review the Project 4 description on Sakai, and start researching/thinking about your web critique essay. Make sure to complete all the installations above, and practice using Visual Composer and the Customizer tool to create pages and change the visual design of your site. 
 
-
 ## Piazza
 
-Have you worked with Wordpress before? What are some other examples of content management systems? Have you made a portfolio of your own work before? 
-
-
+Suggested topics: Have you worked with Wordpress before? What are some other examples of content management systems? Have you made a portfolio of your own work before? 
