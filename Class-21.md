@@ -1,8 +1,5 @@
-
-# Class 21
-
 ## Goal
-Do independent research on Visual Composer and Wordpress to keep working on Project 4 
+Catch up on WP & VC, review techniques for good portfolio design, introduce Information Architecture
 
 ## Lesson
 
