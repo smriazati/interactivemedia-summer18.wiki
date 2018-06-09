@@ -108,7 +108,10 @@ While the plugin is installing/uploading:
 
 When your FTP upload is complete, Visual Composer is "installed", but we still need to activate it and set up the plugin.
  
-[Watch this video to activate VC & build your first page](#)
+Watch these videos to activate VC & build your first page:
+
+* [Part 1](https://youtu.be/Qm-t_t9BXok)
+* [Part 2](https://youtu.be/3UAE_1Womog)
 
 ## Homework
 
