@@ -50,10 +50,10 @@
 
 _Coming soon_
 
-* (19 Tuesday 6/12)[https://github.com/smriazati/interactivemedia-summer18/wiki/Class-19)
-* (20 Wednesday 6/13)[https://github.com/smriazati/interactivemedia-summer18/wiki/Class-20)
-* (21 Thursday 6/14)[https://github.com/smriazati/interactivemedia-summer18/wiki/Class-21)
-* (22 Friday 6/15)[https://github.com/smriazati/interactivemedia-summer18/wiki/Class-22)
-* (23 Monday 6/18)[https://github.com/smriazati/interactivemedia-summer18/wiki/Class-23)
+* [19 Tuesday 6/12](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-19)
+* [20 Wednesday 6/13](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-20)
+* [21 Thursday 6/14](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-21)
+* [22 Friday 6/15](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-22-&-23)
+* [23 Monday 6/18](https://github.com/smriazati/interactivemedia-summer18/wiki/Class-22-&-23)
 
 **Project 4 due 6/18 at 11:55 p.m.**
