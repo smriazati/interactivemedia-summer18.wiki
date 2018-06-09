@@ -1,5 +1,3 @@
-# Class 19
-
 ## Goal
 
 Introduce content management systems, introduce and install Wordpress, introduce and install Visual Composer, learn about portfolio planning
