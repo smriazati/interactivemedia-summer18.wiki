@@ -98,10 +98,7 @@ Watch these two short videos to learn more about plug ins:
 While the plugin is installing/uploading:
 
 * Read [this overview of VC](https://www.wpexplorer.com/visual-composer-guide/)
-* Read through the [Visual Composer documentation site](https://visualcomposer.io/docs/getting-started/)
-* Read about building portfolio sites: 
-    * [10 Steps to the Perfect Portfolio Site](https://www.smashingmagazine.com/2009/02/10-steps-to-the-perfect-portfolio-website/)
-    *   [This article gets harsh, but the tips are real](https://designshack.net/articles/business-articles/6-portfolio-design-mistakes-that-drive-me-nuts/)
+* Skim through the [Visual Composer documentation site](https://visualcomposer.io/docs/getting-started/)
 
 
 ##### Activating Visual Composer & Building a page
