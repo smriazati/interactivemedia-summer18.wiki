@@ -63,7 +63,7 @@ Collect all the thumbnail images for your site, and all the written reflections,
 
 Now that you are more familiar with what VC can do, put your new knowledge into action by building a grid for your Work overview page. 
 
-* Watch this [demo video of how to use VC to build a grid layout for your Work page (https://youtu.be/dsB9UzCMiEk)
+* Watch this [demo video of how to use VC to build a grid layout for your Work page] (https://youtu.be/dsB9UzCMiEk)
 
 
 ## Homework
