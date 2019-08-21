@@ -20,7 +20,7 @@ Think carefully about how users should be able to navigate through your portfoli
 
 Watch these videos about the concepts behind Information Architecture to help you think through your own content structures:
 
-* (Content Modeling)[https://www.lynda.com/Web-User-Experience-tutorials/Content-modeling/174989/367164-4.html?org=unc.edu]
+* [Content Modeling](https://www.lynda.com/Web-User-Experience-tutorials/Content-modeling/174989/367164-4.html?org=unc.edu)
 * [Creating Content Priority Headlines](https://www.lynda.com/Web-User-Experience-tutorials/Creating-content-priority-hierarchies/174989/367165-4.html?org=unc.edu)
 * [Information Architecture](https://www.lynda.com/Web-User-Experience-tutorials/Information-architecture/174989/367166-4.html?org=unc.edu)
 
